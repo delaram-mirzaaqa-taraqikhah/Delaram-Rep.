@@ -1,0 +1,5 @@
+{
+  "name": "LexiBox",
+  "description": "A minimalist flashcard application using the Leitner system to help users learn English vocabulary. Slogan: Turn repetition into mastery. The app features a clean, mint-green interface and persists user progress locally.",
+  "requestFramePermissions": []
+}
